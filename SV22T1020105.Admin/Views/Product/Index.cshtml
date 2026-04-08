@@ -23,8 +23,8 @@
                     <select asp-for="CategoryID" class="form-select">
                         <option value="0">-- Tất cả --</option>
                         @{
-                            var categories = await SV22T1020362.BusinessLayers.CatalogDataService.ListCategoriesAsync(
-                            new SV22T1020362.Models.Common.PaginationSearchInput { Page = 1, PageSize = 0, SearchValue = "" });
+                            var categories = await SV22T1020105.BusinessLayers.CatalogDataService.ListCategoriesAsync(
+                            new SV22T1020105.Models.Common.PaginationSearchInput { Page = 1, PageSize = 0, SearchValue = "" });
                             foreach (var c in categories.DataItems)
                             {
                                 <option value="@c.CategoryID" selected="@(Model.CategoryID == c.CategoryID)">@c.CategoryName</option>
@@ -39,7 +39,7 @@
                         <option value="0">-- Tất cả --</option>
                         @{
                             var suppliers = await PartnerDataService.ListSuppliersAsync(
-                            new SV22T1020362.Models.Common.PaginationSearchInput { Page = 1, PageSize = 0, SearchValue = "" });
+                            new SV22T1020105.Models.Common.PaginationSearchInput { Page = 1, PageSize = 0, SearchValue = "" });
                             foreach (var s in suppliers.DataItems)
                             {
                                 <option value="@s.SupplierID" selected="@(Model.SupplierID == s.SupplierID)">@s.SupplierName</option>

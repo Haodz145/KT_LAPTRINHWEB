@@ -69,10 +69,11 @@
                                         <i class="bi bi-pencil"></i>
                                     </a>
                                     <!-- Xóa trực tiếp không qua confirm view -->
-                                    <a class="btn btn-sm btn-danger"
-                                       href="~/Product/DeletePhoto/@productID?photoId=@item.PhotoID">
-                                        <i class="bi bi-trash"></i>
-                                    </a>
+                                    <!-- Nút này giữ nguyên, sau khi sửa controller sẽ tự mở trang xác nhận -->
+<a class="btn btn-sm btn-danger"
+   href="~/Product/DeletePhoto/@productID?photoId=@item.PhotoID">
+    <i class="bi bi-trash"></i>
+</a>
                                 </td>
                             </tr>
                         }

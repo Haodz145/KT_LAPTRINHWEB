@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "gbhOfB967KE=",
+  "dgSpecHash": "aalTMlUP5fM=",
   "success": true,
   "projectFilePath": "D:\\LapTrinhWeb\\SV22T1020105\\SV22T1020105.Models\\SV22T1020105.Models.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Admin\\.nuget\\packages\\dapper\\2.1.72\\dapper.2.1.72.nupkg.sha512"
+    "C:\\Users\\Admin\\.nuget\\packages\\dapper\\2.1.72\\dapper.2.1.72.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
   ],
   "logs": []
 }

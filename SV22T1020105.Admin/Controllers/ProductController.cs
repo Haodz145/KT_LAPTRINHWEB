@@ -378,11 +378,24 @@ namespace SV22T1020105.Admin.Controllers
         /// </summary>
         /// <param name="id">Mã mặt hàng (dùng để redirect)</param>
         /// <param name="photoId">Mã ảnh cần xóa</param>
+        [AcceptVerbs("GET", "POST")]
         public async Task<IActionResult> DeletePhoto(int id, long photoId)
         {
-            // TODO: Xóa file ảnh vật lý trên server trước khi xóa record trong database
-            await CatalogDataService.DeletePhotoAsync(photoId);
-            return RedirectToAction("Edit", new { id });
+            // POST: thực hiện xóa
+            if (Request.Method == "POST")
+            {
+                // TODO: Xóa file ảnh vật lý trên server trước khi xóa record
+                await CatalogDataService.DeletePhotoAsync(photoId);
+                return RedirectToAction("Edit", new { id });
+            }
+
+            // GET: hiển thị trang xác nhận
+            var model = await CatalogDataService.GetPhotoAsync(photoId);
+            if (model == null)
+                return RedirectToAction("Edit", new { id });
+
+            ViewBag.ProductID = id;
+            return View(model);
         }
 
         #endregion

@@ -1,0 +1,119 @@
+﻿@model SV22T1020105.Models.Catalog.ProductSearchInput
+@{
+    ViewBag.Title = "Sản phẩm";
+    var categories = ViewBag.Categories as List<SV22T1020105.Models.Catalog.Category> ?? new();
+
+    var priceRanges = new[]
+    {
+        (Label: "-- Tất cả mức giá --",    Min: 0,        Max: 0),
+        (Label: "Dưới 100.000 đ",          Min: 0,        Max: 100000),
+        (Label: "100.000 - 500.000 đ",     Min: 100000,   Max: 500000),
+        (Label: "500.000 - 1.000.000 đ",   Min: 500000,   Max: 1000000),
+        (Label: "1.000.000 - 5.000.000 đ", Min: 1000000,  Max: 5000000),
+        (Label: "5.000.000 - 10.000.000 đ",Min: 5000000,  Max: 10000000),
+        (Label: "Trên 10.000.000 đ",       Min: 10000000, Max: 0),
+    };
+}
+
+<div class="row mb-3">
+    <div class="col">
+        <h4>🏪 Danh sách sản phẩm</h4>
+    </div>
+</div>
+
+<form method="get" action="/Product/Search" id="searchForm">
+    <div class="row g-2 mb-4">
+
+        @* Tên hàng *@
+        <div class="col-md-3">
+            <input type="text" name="SearchValue" value="@Model.SearchValue"
+                   class="form-control" placeholder="🔍 Tìm theo tên sản phẩm..." />
+        </div>
+
+        @* Loại hàng *@
+<div class="col-md-3">
+    <select name="CategoryID" class="form-select">
+        <option value="0">-- Tất cả loại hàng --</option>
+        @foreach (var c in categories)
+        {
+            <option value="@c.CategoryID" selected="@(Model.CategoryID == c.CategoryID)">
+                @c.CategoryName
+            </option>
+        }
+    </select>
+</div>
+
+@* Khoảng giá *@
+<div class="col-md-3">
+    <select id="priceRange" class="form-select" onchange="onPriceRangeChange(this)">
+        @foreach (var r in priceRanges)
+        {
+            bool isSelected = (Model.MinPrice == r.Min && Model.MaxPrice == r.Max);
+            <option value="@r.Min|@r.Max" selected="@isSelected">
+                @r.Label
+            </option>
+        }
+    </select>
+</div>
+
+        @* Hidden fields *@
+        <input type="hidden" name="MinPrice" id="hiddenMinPrice" value="@Model.MinPrice" />
+        <input type="hidden" name="MaxPrice" id="hiddenMaxPrice" value="@Model.MaxPrice" />
+        <input type="hidden" name="Page" value="1" />
+        <input type="hidden" name="PageSize" value="@Model.PageSize" />
+
+        @* Nút tìm kiếm *@
+        <div class="col-md-2">
+            <button type="submit" class="btn btn-primary w-100">🔍 Tìm kiếm</button>
+        </div>
+
+        @* Xóa bộ lọc *@
+        <div class="col-md-1">
+            <a asp-controller="Product" asp-action="Index" class="btn btn-outline-secondary w-100">Xóa</a>
+        </div>
+
+    </div>
+</form>
+
+<div id="searchResult">
+    <div class="text-center py-5">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Đang tải...</span>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function onPriceRangeChange(sel) {
+            const parts = sel.value.split("|");
+            document.getElementById("hiddenMinPrice").value = parts[0];
+            document.getElementById("hiddenMaxPrice").value = parts[1];
+        }
+
+        function doSearch(params) {
+            fetch("/Product/Search?" + params)
+                .then(r => r.text())
+                .then(html => {
+                    document.getElementById("searchResult").innerHTML = html;
+                });
+        }
+
+        // Tự load khi mở trang
+        doSearch(new URLSearchParams(new FormData(document.getElementById("searchForm"))));
+
+        // Khi submit form
+        document.getElementById("searchForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            doSearch(new URLSearchParams(new FormData(e.target)));
+        });
+
+        // Phân trang
+        window.loadPage = function (page) {
+            const form = document.getElementById("searchForm");
+            const params = new URLSearchParams(new FormData(form));
+            params.set("Page", page);
+            doSearch(params);
+        }
+    </script>
+}

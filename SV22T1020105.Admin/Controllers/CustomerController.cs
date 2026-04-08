@@ -22,7 +22,7 @@ namespace SV22T1020105.Admin.Controllers
         public IActionResult Index()
         {
             var input = ApplicationContext.GetSessionData<PaginationSearchInput>(SEARCH_CUSTOMER);
-            if (input == null)
+            if (input == null) 
             {
                 input = new PaginationSearchInput()
                 {
@@ -41,7 +41,7 @@ namespace SV22T1020105.Admin.Controllers
         public async Task<IActionResult> Search(PaginationSearchInput input)
         {
             //Tìm kiếm
-            var result = await PartnerDataService.ListCustomersAsync(input);
+            var result =  await PartnerDataService.ListCustomersAsync(input);
 
             //Lưu lại điều kiện tìm kiếm vào Session (Ghi nhớ dữ liệu để quay lại trang vẫn còn)
             ApplicationContext.SetSessionData(SEARCH_CUSTOMER, input);
@@ -74,11 +74,11 @@ namespace SV22T1020105.Admin.Controllers
         {
             ViewBag.title = "Cập nhật thông tin Khách hàng";
             var model = await PartnerDataService.GetCustomerAsync(id);
-            if (model == null)
+            if(model == null)
             {
                 return RedirectToAction("Index");
             }
-
+            
             return View(model);
         }
 
@@ -108,7 +108,7 @@ namespace SV22T1020105.Admin.Controllers
             else if (!(await PartnerDataService.ValidateCustomerEmailAsync(data.Email, data.CustomerID)))
             {
                 ModelState.AddModelError(nameof(data.Email), "Email này đã có khách hàng sử dụng");
-            }
+            }    
             if (string.IsNullOrWhiteSpace(data.Province))
             {
                 ModelState.AddModelError(nameof(data.Province), "Vui lòng chọn Tỉnh/Thành");
@@ -123,7 +123,7 @@ namespace SV22T1020105.Admin.Controllers
             if (!ModelState.IsValid)
             {
                 return View("Edit", data);
-            }
+            }    
 
             //Lưu dữ liệu vào cơ sở dữ liệu
             if (data.CustomerID == 0)
@@ -149,7 +149,7 @@ namespace SV22T1020105.Admin.Controllers
             //{
             //    return Content("Hệ thống đang bận, vui lòng thử lại sau.");
             //}
-
+                    
         }
 
         /// <summary>
@@ -217,8 +217,8 @@ namespace SV22T1020105.Admin.Controllers
             {
                 await PartnerDataService.DeleteCustomerAsync(id);
                 return RedirectToAction("Index");
-            }
-
+            } 
+                
             var model = await PartnerDataService.GetCustomerAsync(id);
             if (model == null)
             {

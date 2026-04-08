@@ -1,4 +1,4 @@
-using SV22T1020105.Admin;
+﻿using SV22T1020105.Admin;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using System.Globalization;
 
@@ -46,6 +46,13 @@ app.UseAuthentication();
 app.UseAuthorization();
 app.UseSession();
 
+// Get Connection String
+string connectionString = builder.Configuration.GetConnectionString("LiteCommerceDB")
+    ?? "KHÔNG TÌM THẤY CONNECTION STRING!";
+
+// DEBUG - hiện connection string lên browser
+app.MapGet("/debug", () => $"CONNECTION STRING: {connectionString}");
+
 //Configure Routing
 app.MapControllerRoute(
     name: "default",
@@ -64,12 +71,7 @@ ApplicationContext.Configure
     configuration: app.Configuration
 );
 
-//Get Connection String from appsettings.json
-string connectionString = builder.Configuration.GetConnectionString("LiteCommerceDB")
-    ?? throw new InvalidOperationException("ConnectionString 'LiteCommerceDB' not found.");
-
 // Initialize Business Layer Configuration
 SV22T1020105.BusinessLayers.Configuration.Initialize(connectionString);
 
 app.Run();
-

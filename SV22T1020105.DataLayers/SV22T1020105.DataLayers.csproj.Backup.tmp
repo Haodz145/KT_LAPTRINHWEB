@@ -1,0 +1,91 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs" />
+    <Compile Include="obj\Debug\net8.0\SV22T1020105.DataLayers.AssemblyInfo.cs" />
+    <Compile Include="obj\Debug\net8.0\SV22T1020105.DataLayers.GlobalUsings.g.cs" />
+    <Compile Include="obj\Debug\net8.0\SV22T1020105.DataLayers.AssemblyInfo.cs" />
+    <Compile Include="obj\Debug\net8.0\SV22T1020105.DataLayers.GlobalUsings.g.cs" />
+    <Compile Include="obj\Release\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs" />
+    <Compile Include="obj\Release\net8.0\SV22T1020105.DataLayers.AssemblyInfo.cs" />
+    <Compile Include="obj\Release\net8.0\SV22T1020105.DataLayers.GlobalUsings.g.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\Debug\net8.0\SV22T1020105.DataLayers.deps.json" />
+    <Content Include="bin\Debug\net8.0\SV22T1020105.DataLayers.deps.json" />
+    <Content Include="bin\Release\net8.0\SV22T1020105.DataLayers.deps.json" />
+    <Content Include="obj\Debug\net8.0\SV22T1020105.DataLayers.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\net8.0\SV22T1020105.DataLayers.sourcelink.json" />
+    <Content Include="obj\Debug\net8.0\SV22T1020105.DataLayers.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\net8.0\SV22T1020105.DataLayers.sourcelink.json" />
+    <Content Include="obj\project.assets.json" />
+    <Content Include="obj\Release\net8.0\SV22T1020105.DataLayers.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\SV22T1020105.DataLayers.csproj.nuget.dgspec.json" />
+    <Content Include="obj\SV22T1020105.DataLayers.csproj.nuget.dgspec.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="bin\Debug\net8.0\SV22T1020105.DataLayers.dll" />
+    <None Include="bin\Debug\net8.0\SV22T1020105.DataLayers.pdb" />
+    <None Include="bin\Debug\net8.0\SV22T1020105.Models.dll" />
+    <None Include="bin\Debug\net8.0\SV22T1020105.Models.pdb" />
+    <None Include="bin\Debug\net8.0\SV22T1020105.DataLayers.dll" />
+    <None Include="bin\Debug\net8.0\SV22T1020105.DataLayers.pdb" />
+    <None Include="bin\Debug\net8.0\SV22T1020105.Models.dll" />
+    <None Include="bin\Debug\net8.0\SV22T1020105.Models.pdb" />
+    <None Include="bin\Release\net8.0\SV22T1020105.DataLayers.dll" />
+    <None Include="bin\Release\net8.0\SV22T1020105.DataLayers.pdb" />
+    <None Include="bin\Release\net8.0\SV22T1020105.Models.dll" />
+    <None Include="bin\Release\net8.0\SV22T1020105.Models.pdb" />
+    <None Include="obj\Debug\net8.0\refint\SV22T1020105.DataLayers.dll" />
+    <None Include="obj\Debug\net8.0\ref\SV22T1020105.DataLayers.dll" />
+    <None Include="obj\Debug\net8.0\SV22T102.6A9D804A.Up2Date" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.AssemblyInfoInputs.cache" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.assets.cache" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.AssemblyInfoInputs.cache" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.assets.cache" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.csproj.BuildWithSkipAnalyzers" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.dll" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Debug\net8.0\SV22T1020105.DataLayers.pdb" />
+    <None Include="obj\project.nuget.cache" />
+    <None Include="obj\Release\net8.0\refint\SV22T1020105.DataLayers.dll" />
+    <None Include="obj\Release\net8.0\ref\SV22T1020105.DataLayers.dll" />
+    <None Include="obj\Release\net8.0\SV22T102.6A9D804A.Up2Date" />
+    <None Include="obj\Release\net8.0\SV22T1020105.DataLayers.AssemblyInfoInputs.cache" />
+    <None Include="obj\Release\net8.0\SV22T1020105.DataLayers.assets.cache" />
+    <None Include="obj\Release\net8.0\SV22T1020105.DataLayers.csproj.AssemblyReference.cache" />
+    <None Include="obj\Release\net8.0\SV22T1020105.DataLayers.csproj.BuildWithSkipAnalyzers" />
+    <None Include="obj\Release\net8.0\SV22T1020105.DataLayers.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Release\net8.0\SV22T1020105.DataLayers.dll" />
+    <None Include="obj\Release\net8.0\SV22T1020105.DataLayers.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Release\net8.0\SV22T1020105.DataLayers.pdb" />
+    <None Include="obj\SV22T1020105.DataLayers.csproj.nuget.g.props" />
+    <None Include="obj\SV22T1020105.DataLayers.csproj.nuget.g.targets" />
+    <None Include="obj\SV22T1020105.DataLayers.csproj.nuget.g.props" />
+    <None Include="obj\SV22T1020105.DataLayers.csproj.nuget.g.targets" />
+    <None Include="SV22T1020105.DataLayers.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.72" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SV22T1020105.Models\SV22T1020105.Models.csproj" />
+  </ItemGroup>
+
+</Project>

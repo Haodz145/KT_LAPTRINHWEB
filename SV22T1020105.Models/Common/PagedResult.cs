@@ -70,14 +70,14 @@
             //Nếu thiếu bên trái
             if (startPage < 1)
             {
-                endPage += 1 - startPage;
+                endPage += (1 - startPage);
                 startPage = 1;
             }
 
             //Nếu thiếu bên phải
             if (endPage > PageCount)
             {
-                startPage -= endPage - PageCount;
+                startPage -= (endPage - PageCount);
                 endPage = PageCount;
             }
 

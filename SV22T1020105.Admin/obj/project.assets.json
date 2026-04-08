@@ -493,6 +493,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Dapper": "2.1.72",
+          "Newtonsoft.Json": "13.0.4",
           "SV22T1020105.DataLayers": "1.0.0",
           "SV22T1020105.Models": "1.0.0"
         },
@@ -509,6 +510,7 @@
         "dependencies": {
           "Dapper": "2.1.72",
           "Microsoft.Data.SqlClient": "7.0.0",
+          "Newtonsoft.Json": "13.0.4",
           "SV22T1020105.Models": "1.0.0"
         },
         "compile": {
@@ -522,7 +524,8 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
-          "Dapper": "2.1.72"
+          "Dapper": "2.1.72",
+          "Newtonsoft.Json": "13.0.4"
         },
         "compile": {
           "bin/placeholder/SV22T1020105.Models.dll": {}
@@ -1415,6 +1418,14 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "frameworkReferences": {
+          "Microsoft.AspNetCore.App": {
+            "privateAssets": "none"
+          },
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
       }
     }

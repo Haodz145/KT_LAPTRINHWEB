@@ -1,7 +1,7 @@
 ﻿namespace SV22T1020105.Models.Sales
 {
     /// <summary>
-    /// Thông tin đầy đủ của một đơn hàng (DTO)
+    /// Thông tin của một đơn hàng khi xem chi tiết (DTO)
     /// </summary>
     public class OrderViewInfo : Order
     {
@@ -39,5 +39,10 @@
         /// Điện thoại người giao hàng
         /// </summary>
         public string ShipperPhone { get; set; } = "";
+
+        /// <summary>
+        /// Tổng tiền đơn hàng (dùng cho hiển thị danh sách và trang chủ)
+        /// </summary>
+        public decimal SumOfPrice { get; set; }
     }
 }

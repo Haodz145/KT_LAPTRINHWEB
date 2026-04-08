@@ -10,6 +10,7 @@ D:\LapTrinhWeb\SV22T1020105\SV22T1020105.BusinessLayers\obj\Debug\net8.0\SV22T10
 D:\LapTrinhWeb\SV22T1020105\SV22T1020105.BusinessLayers\obj\Debug\net8.0\SV22T1020105.BusinessLayers.AssemblyInfoInputs.cache
 D:\LapTrinhWeb\SV22T1020105\SV22T1020105.BusinessLayers\obj\Debug\net8.0\SV22T1020105.BusinessLayers.AssemblyInfo.cs
 D:\LapTrinhWeb\SV22T1020105\SV22T1020105.BusinessLayers\obj\Debug\net8.0\SV22T1020105.BusinessLayers.csproj.CoreCompileInputs.cache
+D:\LapTrinhWeb\SV22T1020105\SV22T1020105.BusinessLayers\obj\Debug\net8.0\SV22T1020105.BusinessLayers.sourcelink.json
 D:\LapTrinhWeb\SV22T1020105\SV22T1020105.BusinessLayers\obj\Debug\net8.0\SV22T102.EF81CC2D.Up2Date
 D:\LapTrinhWeb\SV22T1020105\SV22T1020105.BusinessLayers\obj\Debug\net8.0\SV22T1020105.BusinessLayers.dll
 D:\LapTrinhWeb\SV22T1020105\SV22T1020105.BusinessLayers\obj\Debug\net8.0\refint\SV22T1020105.BusinessLayers.dll
